@@ -1,0 +1,9 @@
+{
+  "payload": {
+    "issued_at": "2026-12-11T19:13:22Z",
+    "expires_at": "2026-12-12T19:13:22Z",
+    "halt": false,
+    "governance_sha256": "622ca968fcb4b7df6d67f737bc5b922d99527e22fe3ead17017dc3f3fd8dc350"
+  },
+  "signature": "lILGVLoOMGtCBnBgVl7MmCbH0BpQcgRqfIi6DugdkA+X88K9Bng6kV7hjuAuzvRtxd0+81bPVBg+Ix4Ox0qSAQ=="
+}

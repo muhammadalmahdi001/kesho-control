@@ -1,9 +1,9 @@
 {
   "payload": {
-    "issued_at": "2026-12-11T20:30:13Z",
-    "expires_at": "2026-12-12T20:30:13Z",
+    "expires_at": "2027-01-12T11:30:44Z",
+    "governance_sha256": "c20b7a815dcb5c2bf8b064f3ace9e35593e2961e2016e144df9d5494bc1e993d",
     "halt": false,
-    "governance_sha256": "c9cd6702762520aa927b41e14703f04517696b629cd7cac70f6d71c795962a97"
+    "issued_at": "2026-12-13T11:30:44Z"
   },
-  "signature": "/B6XLwJ4mkMqL2v4LhJz/JmZaSZzKw9i+B3VQB5loYgvS42FTJlaqLKBMsr20u04AwSMGBOL9rG2ZD3DRl93Ag=="
+  "signature": "AdYODKw0Sq20rPoxvURSv/UJviQVCiOKi5m2wvwb4mzyyTju6h5EsRcrIqLo54TgNzyg10n0oS99v8o+O3weBw=="
 }
